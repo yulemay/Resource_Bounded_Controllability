@@ -1,0 +1,67 @@
+{
+  "generated_at": "2026-12-10T13:20:10.193215",
+  "python_version": "3.9.25 (main, Nov  3 2025, 22:29:32) \n[Clang 20.1.8 ]",
+  "numpy_version": "1.26.4",
+  "pandas_version": "2.3.3",
+  "matplotlib_version": "3.9.4",
+  "N_Haar_targets": 1000,
+  "N_fixed_targets": 6,
+  "baseline_pulses": 10000,
+  "candidate_grid_1D": 200,
+  "candidate_grid_2D": [
+    21,
+    21
+  ],
+  "candidates_1D_per_family": 2000000,
+  "candidates_2D": 4410000,
+  "pulse_subset_seed": 20261210,
+  "pulse_subset_replicates": 5,
+  "pulse_subset_sizes": [
+    1000,
+    2500,
+    5000,
+    10000
+  ],
+  "scaling_grid_sizes_1D": [
+    26,
+    51,
+    101,
+    200
+  ],
+  "candidate_grid_sizes_2D": [
+    6,
+    11,
+    21
+  ],
+  "bootstrap_seed": 20261211,
+  "bootstrap_replicates": 5000,
+  "resource_archive": "Acap_Bcap_slow_exact_21_whiteboard.npz",
+  "fidelity_convention": "Unsquared root Choi-state fidelity",
+  "target_specific_continuous_optimisation": false,
+  "independent_validation_cases": 57,
+  "joint_2D_validation_cases": 45,
+  "common_resource_validation_optimal_cases": 45,
+  "coverage_thresholds": [
+    0.97,
+    0.975,
+    0.979,
+    0.98,
+    0.982,
+    0.99,
+    0.995,
+    0.999,
+    0.9995,
+    0.9999
+  ],
+  "simultaneous_DKW_margin": 0.07374461545844853,
+  "limitations": [
+    "Finite candidate-library optima, not continuous-control optima.",
+    "Pulse subset sensitivity is conditional on the existing library.",
+    "Haar uncertainty is conditional on the surrogate and resource model.",
+    "Bandwidth is represented by an inverse-width proxy.",
+    "Independent validation errors do not constitute uniform error bounds.",
+    "Gate identity and ranking results are surrogate-based.",
+    "The original Haar generation code samples Gaussian matrices independently of target-conditioned optimisation; historical random seed provenance remains incomplete.",
+    "Resource requirements are numerically sampled rather than exact continuous-time peak constraints."
+  ]
+}
